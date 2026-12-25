@@ -214,6 +214,10 @@ chrome.storage.local.get({ saveAs: false }).then(({ saveAs }) => {
   showAsksHint();
 });
 
+const { version } = chrome.runtime.getManifest();
+$('#version').textContent = 'v' + version;
+$('#version').setAttribute('aria-label', `Version ${version}. Open the project page on GitHub`);
+
 // Nothing on the page is read until the user has accepted the notice.
 const NOTICE_VERSION = 1; // raise this when the notice changes in substance
 

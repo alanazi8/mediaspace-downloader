@@ -59,6 +59,19 @@ header h1 {
   font-weight: 650;
 }
 
+#version {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+#version:hover { background: var(--panel); color: var(--accent); text-decoration: underline; }
+
 .icon-btn {
   width: 44px;
   height: 44px;
