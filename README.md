@@ -1,7 +1,8 @@
 # Video Downloader for MediaSpace
 
 Save a Kaltura MediaSpace video as **one file**, in the highest quality or a
-smaller one. Works in Chrome, Brave, Edge and Firefox.
+smaller one. Tested in Chrome, Brave and Firefox. Edge should work too, but is not
+tested.
 
 ![The popup listing the qualities for a lecture](docs/images/screenshot-1.png)
 
@@ -18,17 +19,18 @@ smaller one. Works in Chrome, Brave, Edge and Firefox.
 
 ## Install
 
-It is not in the browser stores. To install it from this repository:
+It is not in the browser stores. Download the zip for your browser from the
+[latest release](https://github.com/alanazi8/mediaspace-downloader/releases/latest).
 
 **Chrome, Brave or Edge**
 
-1. Download this repository (**Code > Download ZIP**) and unzip it.
+1. Download the zip ending in `-chrome.zip` and unzip it into a folder you will keep.
 2. Open `chrome://extensions` (or `brave://extensions`, `edge://extensions`).
 3. Turn on **Developer mode**, click **Load unpacked**, and pick the unzipped folder.
 
 **Firefox 140 or later**
 
-1. Run `python tools/build.py` to create the Firefox zip in `dist/`.
+1. Download the zip ending in `-firefox.zip`. Do not unzip it.
 2. Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**,
    and pick that zip. Firefox removes it when you close the browser.
 
@@ -49,6 +51,12 @@ and turn off **Ask where to save each file before downloading**. Files then go
 straight to your Downloads folder.
 
 When the browser does ask, the dialog opens in the last folder you used.
+
+### Using it with D2L, Canvas and other course sites
+
+Course sites such as D2L Brightspace or Canvas often link to MediaSpace. Open the
+video there, then click the icon. Players embedded in the course page should work
+too, but this is not fully tested.
 
 ## Limits
 

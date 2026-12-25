@@ -32,7 +32,7 @@ Open a video, click the icon, pick a quality, and download one complete file.
 
 - See every available quality with its file size
 - Highest quality selected for you
-- Works with players embedded in course sites such as Canvas and D2L
+- Open the video from a course site such as Canvas or D2L, then click the icon
 - No ads, no tracking
 
 IMPORTANT: Owners choose whether their MediaSpace video can be downloaded. This extension does not check that choice and works even when downloads are off, so get the owner's permission first. Do not share recordings, and follow your school's rules.
