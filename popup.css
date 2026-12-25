@@ -81,6 +81,10 @@ main::-webkit-scrollbar-thumb:hover { background: var(--accent); }
 
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
+#notice h2 { margin: 4px 0 8px; font-size: 17px; }
+#notice ul { margin: 0 0 14px; padding-left: 20px; }
+#notice li { margin-bottom: 10px; }
+
 .status { color: var(--muted); padding: 6px 2px; }
 .status.error { color: var(--bad); }
 .status:empty { display: none; }

@@ -5,13 +5,20 @@ smaller one. Works in Chrome, Brave, Edge and Firefox.
 
 ![The popup listing the qualities for a lecture](docs/images/screenshot-1.png)
 
-> For videos you are allowed to save, such as your own lectures for offline
-> study. Follow your school's rules and the owner's copyright.
-> This project is not affiliated with Kaltura.
+## Read this first
+
+- **Get the owner's permission.** MediaSpace lets each owner choose whether a video
+  can be downloaded, and that is normally off. This extension does not check that
+  choice, and it works even when downloads are off. Being able to watch a video
+  does not mean you may keep a copy.
+- **Don't share recordings.** They belong to the instructor, the school or another
+  owner, and may show classmates. Follow your syllabus and your school's rules.
+- **You are responsible for how you use it.** It comes with no warranty.
+- This project is not affiliated with or endorsed by Kaltura.
 
 ## Install
 
-It is not in the browser stores yet. To install it from this repository:
+It is not in the browser stores. To install it from this repository:
 
 **Chrome, Brave or Edge**
 
@@ -28,7 +35,7 @@ It is not in the browser stores yet. To install it from this repository:
 ## Use
 
 1. Open a MediaSpace video and wait for the player to load.
-2. Click the extension's icon.
+2. Click the extension's icon. The first time, read the notice and press **I agree**.
 3. Pick a quality and press **Download**.
 
 **Original upload** is the file exactly as its owner uploaded it. It is listed
@@ -45,7 +52,8 @@ When the browser does ask, the dialog opens in the last folder you used.
 
 ## Limits
 
-- It only gets videos you can already watch. It does not unlock anything.
+- It only works on videos your account can already open. It does not get past logins
+  or "Access Denied" pages.
 - DRM-protected videos, encrypted streams and live streams are refused.
 - Download links expire. If one fails, reload the video page and try again.
 - A few videos exist only as a segmented stream. The extension joins the segments
@@ -63,7 +71,8 @@ When the browser does ask, the dialog opens in the last folder you used.
 | `offscreen` (Chrome, Brave, Edge) | Join segments into one file |
 | Other sites (optional) | Asked for only if a player is embedded from another address |
 
-No data is collected. See the [privacy policy](PRIVACY.md).
+The developer receives no data. The video's session key and ID go only to the
+video's own server. See the [privacy policy](PRIVACY.md).
 
 ## How it works
 
@@ -92,4 +101,5 @@ There are no dependencies and no build step for development.
 
 ## License
 
-[GPL-3.0](LICENSE)
+Copyright (C) 2026 alanazi8. Free software under the [GPL-3.0](LICENSE), with no
+warranty.

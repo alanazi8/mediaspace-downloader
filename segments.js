@@ -1,3 +1,5 @@
+// Copyright (C) 2026 alanazi8. Licensed under GPL-3.0, see LICENSE.
+//
 // Fallback for qualities that Kaltura only offers as a segmented HLS stream:
 // download every segment and join them, in order, into one file.
 //

@@ -1,3 +1,4 @@
+# Copyright (C) 2026 alanazi8. Licensed under GPL-3.0, see LICENSE.
 """Build the store packages: python tools/build.py
 
 Writes dist/mediaspace-downloader-<version>-chrome.zip (Chrome, Brave, Edge)
@@ -24,7 +25,8 @@ def firefox_manifest(manifest):
         "gecko": {
             "id": "mediaspace-downloader@alanazi8.github.io",
             "strict_min_version": "140.0",
-            "data_collection_permissions": {"required": ["none"]},
+            # The video's session key and address go to the video's own server.
+            "data_collection_permissions": {"required": ["authenticationInfo", "websiteContent"]},
         }
     }
     return m

@@ -1,3 +1,5 @@
+// Copyright (C) 2026 alanazi8. Licensed under GPL-3.0, see LICENSE.
+//
 // Background script: starts downloads and tracks segment-joining jobs.
 // It is a service worker in Chrome and Brave, and an event page in Firefox.
 

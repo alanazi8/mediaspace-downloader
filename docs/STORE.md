@@ -1,5 +1,11 @@
 # Store listing
 
+> **Status: not submitted, and not recommended as it is.** Chrome's policy bans
+> extensions that enable unauthorized downloads of copyrighted media. This one does
+> not check whether the owner allowed downloads, and a disclaimer does not change
+> that. Expect a rejection or a takedown request to be possible. The repository must
+> also be public, or the privacy policy link will not open for reviewers.
+
 Text to paste into the Chrome Web Store (also used by Brave and Edge users) and
 Firefox Add-ons. Build the packages first: `python tools/build.py`.
 
@@ -16,20 +22,24 @@ Brave installs from the Chrome Web Store and has no store of its own.
 
 **Category:** Tools
 
-**Summary:** Save Kaltura MediaSpace videos you can watch as one file, in the highest quality or a smaller one. Not affiliated with Kaltura.
+**Summary:** Save Kaltura MediaSpace videos you have permission to keep, as one file. Not affiliated with Kaltura.
 
 **Description:**
 
-Save lecture recordings and other MediaSpace videos for offline viewing.
+Save your own MediaSpace videos, and others you have permission to keep, for offline viewing.
 
 Open a video, click the icon, pick a quality, and download one complete file.
 
 - See every available quality with its file size
 - Highest quality selected for you
 - Works with players embedded in course sites such as Canvas and D2L
-- No account, no ads, no tracking
+- No ads, no tracking
 
-This extension only works with videos you can already watch. It does not bypass logins, permissions or DRM. Only save videos you have the right to save, and follow your school's rules and the owner's copyright.
+IMPORTANT: Owners choose whether their MediaSpace video can be downloaded. This extension does not check that choice and works even when downloads are off, so get the owner's permission first. Do not share recordings, and follow your school's rules.
+
+It only works on videos your account can already open. It does not get past logins or DRM.
+
+Privacy: it reads the video's title, addresses and session key when you click the icon, and sends the key and video ID only to that video's own server. The developer receives nothing.
 
 Not affiliated with or endorsed by Kaltura.
 
@@ -53,7 +63,11 @@ Not affiliated with or endorsed by Kaltura.
 
 **Remote code:** No.
 
-**Data usage:** Tick *Authentication information* (the page's video session key) and *Website content* (the video's title and address). Both are used on the device, and sent only to the video's own Kaltura server. Certify all three statements.
+**Data usage:** Tick *Authentication information* (the page's video session key) and *Website content* (the video's title and address). Both are used on the device, and sent only to the video's own Kaltura server. The popup shows this and asks for agreement before first use. Certify the statements only if they are still true of the code.
+
+## Firefox data declaration
+
+`tools/build.py` declares `authenticationInfo` (the session key) and `websiteContent` (the video's ID and address). Mozilla does not say which one covers a session key, so both are listed.
 
 ## Note for reviewers
 

@@ -9,16 +9,26 @@
   <header>
     <img src="icon48.png" alt="" width="28" height="28">
     <h1>MediaSpace Downloader</h1>
-    <button id="refresh" class="icon-btn" title="Scan the page again" aria-label="Scan the page again">&#x21bb;</button>
+    <button id="refresh" class="icon-btn" title="Scan the page again" aria-label="Scan the page again" hidden>&#x21bb;</button>
   </header>
 
-  <main>
+  <main id="notice" hidden>
+    <h2>Before you start</h2>
+    <ul>
+      <li><b>Get permission.</b> Owners choose whether their video can be downloaded. This extension does not check, and works even if they left downloads off. Save only videos you own or may keep.</li>
+      <li><b>Don’t share recordings.</b> They belong to their owner and may show other people. Follow your school’s rules.</li>
+      <li><b>What it reads.</b> When you click the icon, it reads the page’s video title, addresses and session key. It sends the key and video ID only to that video’s own server, to list qualities and download. The developer receives nothing.</li>
+    </ul>
+    <button id="agree" class="primary">I agree</button>
+  </main>
+
+  <main id="app" hidden>
     <div id="status" class="status" role="status"></div>
     <button id="allow" class="primary" hidden></button>
     <div id="videos"></div>
   </main>
 
-  <footer>
+  <footer hidden>
     <label class="check">
       <input type="checkbox" id="saveAs">
       <span>Ask where to save each time</span>

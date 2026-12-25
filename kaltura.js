@@ -1,3 +1,5 @@
+// Copyright (C) 2026 alanazi8. Licensed under GPL-3.0, see LICENSE.
+//
 // Finds the Kaltura player on a page and works out its download links.
 //
 // How MediaSpace streams video: the Kaltura player asks Kaltura's "playManifest"

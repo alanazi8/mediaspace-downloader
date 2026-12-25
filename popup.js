@@ -1,3 +1,5 @@
+// Copyright (C) 2026 alanazi8. Licensed under GPL-3.0, see LICENSE.
+//
 // Popup: finds Kaltura videos in the current tab, lists their qualities and
 // starts the download.
 
@@ -211,4 +213,17 @@ chrome.storage.local.get({ saveAs: false }).then(({ saveAs }) => {
   $('#saveAs').checked = saveAs;
   showAsksHint();
 });
-scan();
+
+// Nothing on the page is read until the user has accepted the notice.
+const NOTICE_VERSION = 1; // raise this when the notice changes in substance
+
+function start(agreed) {
+  $('#notice').hidden = agreed;
+  for (const node of [$('#app'), $('#refresh'), $('footer')]) node.hidden = !agreed;
+  if (agreed) scan();
+}
+$('#agree').addEventListener('click', async () => {
+  await chrome.storage.local.set({ agreed: NOTICE_VERSION });
+  start(true);
+});
+chrome.storage.local.get({ agreed: 0 }).then(({ agreed }) => start(agreed === NOTICE_VERSION));

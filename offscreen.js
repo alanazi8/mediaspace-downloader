@@ -1,3 +1,5 @@
+// Copyright (C) 2026 alanazi8. Licensed under GPL-3.0, see LICENSE.
+//
 // Offscreen document (Chrome and Brave only): runs the segment joiner.
 
 chrome.runtime.onMessage.addListener((msg) => {
