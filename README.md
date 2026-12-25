@@ -1,8 +1,7 @@
 # Video Downloader for MediaSpace
 
 Save a Kaltura MediaSpace video as **one file**, in the highest quality or a
-smaller one. Tested in Chrome, Brave and Firefox. Edge should work too, but is not
-tested.
+smaller one. Tested in Chrome, Brave, Edge and Firefox.
 
 ![The popup listing the qualities for a lecture](docs/images/screenshot-1.png)
 
@@ -51,6 +50,9 @@ and turn off **Ask where to save each file before downloading**. Files then go
 straight to your Downloads folder.
 
 When the browser does ask, the dialog opens in the last folder you used.
+
+In Edge, if **Ask me what to do with each download** is on, the file waits in Edge's
+Downloads panel until you choose to save it. That setting is off by default.
 
 ### Using it with D2L, Canvas and other course sites
 
