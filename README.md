@@ -109,6 +109,12 @@ flowchart LR
 
 There are no dependencies and no build step for development.
 
+## Credits
+
+Made by [alanazi8](https://github.com/alanazi8). Built with the help of
+[Claude](https://claude.com/claude-code), Anthropic's AI assistant, which helped write
+and test the code.
+
 ## License
 
 Copyright (C) 2026 alanazi8. Free software under the [GPL-3.0](LICENSE), with no
