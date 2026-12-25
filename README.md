@@ -33,6 +33,17 @@ It is not in the browser stores. Download the zip for your browser from the
 2. Open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**,
    and pick that zip. Firefox removes it when you close the browser.
 
+### Update to a new version
+
+Extensions installed this way do not update themselves. The popup shows the version
+you have.
+
+1. Download the zip for your browser from the
+   [latest release](https://github.com/alanazi8/mediaspace-downloader/releases/latest).
+2. In Chrome, Brave or Edge, unzip it over the files in your existing folder, then
+   press the reload arrow on the extension's card. In Firefox, load the new zip the
+   same way as the first time.
+
 ## Use
 
 1. Open a MediaSpace video and wait for the player to load.
