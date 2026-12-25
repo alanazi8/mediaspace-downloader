@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>MediaSpace Downloader</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icon48.png" alt="" width="28" height="28">
+    <h1>MediaSpace Downloader</h1>
+    <button id="refresh" class="icon-btn" title="Scan the page again" aria-label="Scan the page again">&#x21bb;</button>
+  </header>
+
+  <main>
+    <div id="status" class="status" role="status"></div>
+    <button id="allow" class="primary" hidden></button>
+    <div id="videos"></div>
+  </main>
+
+  <footer>
+    <label class="check">
+      <input type="checkbox" id="saveAs">
+      <span>Ask where to save each time</span>
+    </label>
+    <div id="asksHint" class="hint" hidden>
+      <p>Your browser still asks for every download. Turn off <b>Ask where to save each file</b> in its settings.</p>
+      <button id="openSettings" class="secondary">Open settings</button>
+    </div>
+  </footer>
+
+  <template id="video-tpl">
+    <section class="video">
+      <h2 class="title"></h2>
+      <div class="meta"></div>
+      <div class="options" role="radiogroup" aria-label="Quality"></div>
+      <button class="download primary">Download</button>
+      <div class="progress" hidden>
+        <div class="bar"><div class="fill"></div></div>
+        <div class="progress-row">
+          <span class="progress-text"></span>
+          <button class="cancel secondary">Cancel</button>
+        </div>
+      </div>
+      <div class="note" role="status"></div>
+    </section>
+  </template>
+
+  <script src="kaltura.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

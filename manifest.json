@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Video Downloader for MediaSpace",
+  "short_name": "MediaSpace Downloader",
+  "version": "1.2.0",
+  "description": "Save Kaltura MediaSpace videos you can watch as one file, in the highest quality or a smaller one. Not affiliated with Kaltura.",
+  "minimum_chrome_version": "116",
+  "permissions": ["activeTab", "scripting", "downloads", "storage", "offscreen"],
+  "host_permissions": ["https://*.kaltura.com/*"],
+  "optional_host_permissions": ["https://*/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Download this MediaSpace video",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  }
+}
